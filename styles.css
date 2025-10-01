@@ -1,0 +1,219 @@
+:root {
+    --primary: #1a4b2c;
+    --secondary: #2d6a4f;
+    --success: #2ecc71;
+    --warning: #f39c12;
+    --danger: #e74c3c;
+    --light: #f8f9fa;
+    --dark: #343a40;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Navbar */
+.navbar-dark.bg-primary {
+    background-color: var(--primary) !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+}
+
+/* Cards Statistiques */
+.stat-card {
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.stat-card .card-title {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.75rem;
+    color: #6c757d;
+}
+
+.stat-card .card-text {
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.stat-card i {
+    font-size: 1.5rem;
+    opacity: 0.7;
+}
+
+/* Card Revenus Mensuels */
+.revenue-card {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    color: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.revenue-card .card-text {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Tableaux */
+.table th {
+    background-color: var(--primary);
+    color: white;
+    font-weight: 600;
+    border-top: 2px solid #fff;
+    border-bottom: 2px solid #fff;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* Badges de statut */
+.status-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status-confirmee {
+    background-color: var(--success);
+    color: white;
+}
+
+.status-attente {
+    background-color: var(--warning);
+    color: #212529;
+}
+
+.status-annulee {
+    background-color: var(--danger);
+    color: white;
+}
+
+/* Formulaire */
+.form-control, .form-select {
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 1rem;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.form-control:focus, .form-select:focus {
+    box-shadow: 0 0 0 3px rgba(0,123,255,0.25);
+    border-color: #007bff;
+}
+
+/* Boutons */
+.btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-secondary {
+    border-width: 2px;
+}
+
+/* Section d'aide */
+.help-section {
+    background-color: #f8f9fa;
+    border-left: 4px solid var(--primary);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 1.5rem;
+}
+
+/* Splash Screen */
+.splash-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease;
+}
+
+.splash-content {
+    text-align: center;
+    color: white;
+}
+
+.splash-screen.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .stat-card {
+        margin-bottom: 1rem;
+    }
+    
+    .card-header h5 {
+        font-size: 1.1rem;
+    }
+    
+    .form-control, .form-select {
+        font-size: 0.95rem;
+    }
+    
+    .btn {
+        font-size: 0.95rem;
+        padding: 8px 16px;
+    }
+}
+/* Footer de signature */
+.footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+    margin-top: 2rem;
+    font-size: 0.875rem;
+}
+
+.footer .text-primary {
+    font-weight: 600;
+    color: var(--primary) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer {
+        font-size: 0.75rem;
+    }
+}
